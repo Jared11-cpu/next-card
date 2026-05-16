@@ -40,6 +40,14 @@ Open:
 http://localhost:3000
 ```
 
+On this Windows/Codex desktop environment, if `pnpm` or `node` is not available from PATH, run:
+
+```powershell
+powershell -ExecutionPolicy Bypass -File scripts/start-dev.ps1
+```
+
+The script downloads a standalone pnpm if needed, repairs the local node shim, clears stale `.next` dev cache, and starts the app on port `3000`.
+
 ## Verify
 
 ```bash
